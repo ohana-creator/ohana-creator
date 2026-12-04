@@ -81,9 +81,8 @@ Design         Canva · Figma · Brand Identity
 
 ## Background
 
-- Common Core, **Escola 42 Luanda** — May 2024 to May 2026
-- High School in Physics and Biology, **CEPI Luanda** — 2020 to 2023
-- IELTS 6.5 · SAT 1070
+- Common Core, **42 Luanda** — May 2024 to May 2026
+- Advanced Curriculum, **42 Lisboa** - July 2026 ongoing
 
 **Certifications**
 
